@@ -8,6 +8,8 @@ A curated list of Awesome github profile actions that can be used on your github
 - [WakaTime Stats](https://github.com/anmol098/waka-readme-stats)
 - [Github README Stats](https://github.com/soulteary/github-readme-stats-action)
 - [User Statisticatian](https://github.com/cicirello/user-statistician)
+- [Github README Info](https://github.com/th3c0d3br34ker/github-readme-info)
+-  [README Project Cards](https://github.com/gnnrsc/readme-project-cards)
 
 #### 📈 Graphs
 - [Github Profile 3D Contributions](https://github.com/yoshi389111/github-profile-3d-contrib)
