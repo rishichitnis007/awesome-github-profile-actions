@@ -26,6 +26,7 @@ If you enjoy this project, Don’t just fork it, :star: it as well
 #### 🏙️ Cards
 - [Youtube Cards](https://github.com/denvercoder1/github-readme-youtube-cards)
 - [Streak Stats](https://github.com/denvercoder1/github-readme-streak-stats)
+- [Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 
 #### 🎯 Activity
 
