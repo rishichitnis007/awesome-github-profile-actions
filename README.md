@@ -2,8 +2,7 @@
 # Awesome Github Profile Actions
 A curated list of Awesome github profile actions that can be used on your github Profile README.
 
-If you enjoy this project, Don’t just fork it, :star: it as well
-
+If you enjoy this project, please don't just fork it, make sure to :star: it as well.
 ## Categories
 
 #### 📊 Stats
