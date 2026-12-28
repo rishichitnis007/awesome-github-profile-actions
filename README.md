@@ -12,7 +12,8 @@ If you enjoy this project, please don't just fork it, make sure to :star: it as 
 - [User Statisticatian](https://github.com/cicirello/user-statistician)
 - [Github README Info](https://github.com/th3c0d3br34ker/github-readme-info)
 - [README Project Cards](https://github.com/gnnrsc/readme-project-cards)
-- [Github Stats Terminal Style](https://github.com/yogeshwaran01/github-stats-terminal-style) 
+- [Github Stats Terminal Style](https://github.com/yogeshwaran01/github-stats-terminal-style)
+- [Pull Request Stats](https://github.com/flowwer-dev/pull-request-stats)
 
 #### 📈 Graphs
 - [Github Profile 3D Contributions](https://github.com/yoshi389111/github-profile-3d-contrib)
@@ -37,6 +38,9 @@ If you enjoy this project, please don't just fork it, make sure to :star: it as 
 #### Quotes
 - [Quotes](https://github.com/PiyushSuthar/github-readme-quotes)
 
+#### Others
+
+- [Github README Info](https://github.com/th3c0d3br34ker/github-readme-info)
 
 ## Thanks to ...
 
