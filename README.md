@@ -3,6 +3,7 @@
 A curated list of Awesome github profile actions that can be used on your github Profile README.
 
 If you enjoy this project, please don't just fork it, make sure to :star: it as well.
+
 ## Categories
 
 #### 📊 Stats
@@ -10,7 +11,8 @@ If you enjoy this project, please don't just fork it, make sure to :star: it as 
 - [Github README Stats](https://github.com/soulteary/github-readme-stats-action)
 - [User Statisticatian](https://github.com/cicirello/user-statistician)
 - [Github README Info](https://github.com/th3c0d3br34ker/github-readme-info)
--  [README Project Cards](https://github.com/gnnrsc/readme-project-cards)
+- [README Project Cards](https://github.com/gnnrsc/readme-project-cards)
+- [Github Stats Terminal Style](https://github.com/yogeshwaran01/github-stats-terminal-style) 
 
 #### 📈 Graphs
 - [Github Profile 3D Contributions](https://github.com/yoshi389111/github-profile-3d-contrib)
