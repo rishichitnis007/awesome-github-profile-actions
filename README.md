@@ -14,6 +14,7 @@ If you enjoy this project, please don't just fork it, make sure to :star: it as 
 - [README Project Cards](https://github.com/gnnrsc/readme-project-cards)
 - [Github Stats Terminal Style](https://github.com/yogeshwaran01/github-stats-terminal-style)
 - [Pull Request Stats](https://github.com/flowwer-dev/pull-request-stats)
+- [Wakatime Stats](https://github.com/anmol098/waka-readme-stats)
 
 #### 📈 Graphs
 - [Github Profile 3D Contributions](https://github.com/yoshi389111/github-profile-3d-contrib)
